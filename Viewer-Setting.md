@@ -15,3 +15,8 @@
 自動：じどう： automatic
 回転：かいてん：rotation
 * アノテーション表示： Annotation display
+* メニューを閉じる:  :close the menu
+閉じる：とじ：
+* 先頭に戻る: go back the top
+* ビューアを終了する: Exit the viewer
+終了する：しゅうりょう：　exit
