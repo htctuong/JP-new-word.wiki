@@ -18,5 +18,7 @@
 * メニューを閉じる:  :close the menu
 閉じる：とじ：
 * 先頭に戻る: go back the top
+先頭:せんとう :head
+戻る:もどる :go back
 * ビューアを終了する: Exit the viewer
 終了する：しゅうりょう：　exit
