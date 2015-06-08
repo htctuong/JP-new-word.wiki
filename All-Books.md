@@ -30,7 +30,7 @@
 * 未読にする: I want to unread
 * 未読:みどく:Not yet read
 * ローカルからコンテンツを削除: Remove content from the local
-* 削除:しゃくじょ:Delete
+* 削除:さくじょ:Delete
 * ショートカットを削除: Shōtokatto o sakujo:Remove shortcut
 [設定]: setting
 * ライセンス情報：License information
